@@ -1,5 +1,5 @@
 import os
-nome = input("Informe seu nome: ").strip().title()
+import time
 idade = int(input("Informe sua idade: "))
 
 while True:
@@ -16,32 +16,49 @@ while True:
     match opcao:
         case "1":
             if idade >= 16:
-                print("Seu ingresso será enviado por email")
+                print("Filme: Amnhecer na Colheita")
+                print("Sala: 01")
+                print("Nº 121314")
                 break
             else:
                 print("Você está fora da classificação indicativa")
+                time.sleep(3)
         case "2":
             if idade >= 12:
-                print("Seu ingresso será enviado por email")
+                print("Filme: Eu sou o Hocky")
+                print("Sala: 02")
+                print("Nº 151617")
                 break
             else:
                 print("Você está fora da classificação indicativa")
+                time.sleep(3)
         case "3":
             if idade >= 12:
-                print("Seu ingresso será enviado por email")
+                print("Filme: Entrando numa grande fria")
+                print("Sala: 03")
+                print("Nº 181920")
                 break
             else:
                 print("Você está fora da classificação indicativa")
+                time.sleep(3)
         case "4":
             if idade >= 18:
-                print("Seu ingresso será enviado por email")
-                break
+               print("Filme: Verão da lata")
+               print("Sala: 04")
+               print("Nº 212223")
+               break
             else:
                 print("Você está fora da classificação indicativa")
+                time.sleep(3)
         case "5":
             if idade >= 10:
-                print("Seu ingresso será enviado por email")
+                print("Filme: Se eu fosse você 3")
+                print("Sala: 05")
+                print("Nº 242526")
                 break
             else:
-                print("Você está fora da classificação indicativa")
-            
+                print("Você está fora da classificação indicativa.")
+                time.sleep(3)
+        case _:
+            print("Opção inválida.")
+            time.sleep(3)
